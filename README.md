@@ -24,7 +24,7 @@ Developers, manufacturers, researchers, educators, students, associations and vo
 
 ### Status
 
-Early planning stage. Public repositories present intentions, not released software. Internal implementations and governance remain private. No confirmed manufacturer partnership, medical approval, active fundraising or commercial offer is announced. Code and asset licensing remain under review. Respect privacy, intellectual property, consent and physical safety.
+Early planning stage. Public repositories present intentions, not released software. Internal implementations and governance remain private. No confirmed manufacturer partnership, medical approval, active fundraising or commercial offer is announced. Licensing follows the [published policy](LICENSING.md); check each repository for its actual license. Respect privacy, intellectual property, consent and physical safety.
 
 ## Français
 
@@ -46,7 +46,7 @@ Développeurs, fabricants, chercheurs, enseignants, étudiants, associations et 
 
 ### Statut
 
-Phase initiale de conception. Les dépôts publics présentent des intentions, et non des logiciels diffusés. Les implémentations et la gouvernance interne restent privées. Aucun partenariat fabricant confirmé, agrément médical, collecte active ou offre commerciale n'est annoncé. Les licences du code et des ressources restent en étude. Respectez la confidentialité, la propriété intellectuelle, le consentement et la sécurité physique.
+Phase initiale de conception. Les dépôts publics présentent des intentions, et non des logiciels diffusés. Les implémentations et la gouvernance interne restent privées. Aucun partenariat fabricant confirmé, agrément médical, collecte active ou offre commerciale n'est annoncé. Les licences suivent la [politique publiée](LICENSING.md) ; vérifier la licence effective de chaque dépôt. Respectez la confidentialité, la propriété intellectuelle, le consentement et la sécurité physique.
 
 ## Directory / Annuaire
 
@@ -66,6 +66,19 @@ Phase initiale de conception. Les dépôts publics présentent des intentions, e
 | [icik-robotics-health-open](https://github.com/Icikonshop/icik-robotics-health-open) | Collaborative medical robotics research | Recherche collaborative en robotique médicale |
 | [icik-robotics-solidarity-open](https://github.com/Icikonshop/icik-robotics-solidarity-open) | Inclusive and solidarity robotics | Robotique inclusive et solidaire |
 | [icik-robotics-community](https://github.com/Icikonshop/icik-robotics-community) | Community hub | Portail communautaire |
+| [icik-robotics-specifications](https://github.com/Icikonshop/icik-robotics-specifications) | Interoperability specifications | Spécifications d’interopérabilité |
+| [icik-robotics-benchmarks](https://github.com/Icikonshop/icik-robotics-benchmarks) | Reproducible benchmarks | Tests comparatifs reproductibles |
+| [icik-robotics-safety](https://github.com/Icikonshop/icik-robotics-safety) | Generic safety guidance and tools | Référentiels et outils génériques de sûreté |
+| [icik-robotics-ros2](https://github.com/Icikonshop/icik-robotics-ros2) | ROS 2 integration | Intégration ROS 2 |
+| [icik-robotics-urdf](https://github.com/Icikonshop/icik-robotics-urdf) | Generic robot description models | Modèles robotiques génériques |
+| [icik-robotics-datasets](https://github.com/Icikonshop/icik-robotics-datasets) | Open and synthetic research data | Données ouvertes et synthétiques |
+| [icik-robotics-bionics-open](https://github.com/Icikonshop/icik-robotics-bionics-open) | Non-confidential bionic robotics research | Recherche bionique non confidentielle |
+| [icik-security-connect](https://github.com/Icikonshop/icik-security-connect) | Security interoperability interfaces | Interfaces d’interopérabilité de sécurité |
+| [icik-robot-security-sdk](https://github.com/Icikonshop/icik-robot-security-sdk) | Security developer interfaces | Interfaces de développement de sécurité |
+| [icik-robot-security-standard](https://github.com/Icikonshop/icik-robot-security-standard) | Security specifications | Spécifications de sécurité |
+| [icik-robot-security-tests](https://github.com/Icikonshop/icik-robot-security-tests) | Simulated security tests | Tests de sécurité simulés |
+
+All 25 public repositories are listed. At the time of this inventory, they contain planning and presentation documents; no released implementation is asserted here. / Les 25 dépôts publics sont listés. À la date de cet inventaire, ils contiennent des documents de présentation et de planification ; aucune implémentation publiée n’est affirmée ici.
 
 ## Community documents / Documents communautaires
 
@@ -78,4 +91,4 @@ Phase initiale de conception. Les dépôts publics présentent des intentions, e
 - [Robotics safety / Sécurité robotique](SAFETY.md)
 - [Partnerships / Partenariats](PARTNERSHIPS.md)
 
-© 2026 Icikonshop SASU. All rights reserved / Tous droits réservés.
+© 2026–2027 Icikonshop SASU. See [LICENSE.md](LICENSE.md) for documentation licensing and exclusions. / Voir les licences et exclusions.
