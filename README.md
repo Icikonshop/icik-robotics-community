@@ -28,7 +28,7 @@ Developers, manufacturers, researchers, educators, students, associations and vo
 
 ### Status
 
-Early planning stage. Public repositories present intentions, not released software. Internal implementations and governance remain private. No confirmed manufacturer partnership, medical approval, active fundraising or commercial offer is announced. Licensing follows the [published policy](LICENSING.md); check each repository for its actual license. Respect privacy, intellectual property, consent and physical safety.
+Initial draft programme: 25 public repositories have review proposals, including 24 offline synthetic technical prototypes and this documentation portal. No software release is claimed. Internal implementations and governance remain private. No confirmed manufacturer partnership, medical approval, active fundraising or commercial offer is announced. Licensing follows the [published policy](LICENSING.md); check each repository for its actual license. Respect privacy, intellectual property, consent and physical safety.
 
 ## Français
 
@@ -50,7 +50,7 @@ Développeurs, fabricants, chercheurs, enseignants, étudiants, associations et 
 
 ### Statut
 
-Phase initiale de conception. Les dépôts publics présentent des intentions, et non des logiciels diffusés. Les implémentations et la gouvernance interne restent privées. Aucun partenariat fabricant confirmé, agrément médical, collecte active ou offre commerciale n'est annoncé. Les licences suivent la [politique publiée](LICENSING.md) ; vérifier la licence effective de chaque dépôt. Respectez la confidentialité, la propriété intellectuelle, le consentement et la sécurité physique.
+Programme initial en brouillon : 25 dépôts publics disposent d'une proposition de revue, dont 24 prototypes techniques hors ligne et ce portail documentaire. Aucun logiciel finalisé ou diffusé en version n'est revendiqué. Les implémentations et la gouvernance interne restent privées. Aucun partenariat fabricant confirmé, agrément médical, collecte active ou offre commerciale n'est annoncé. Les licences suivent la [politique publiée](LICENSING.md) ; vérifier la licence effective de chaque dépôt. Respectez la confidentialité, la propriété intellectuelle, le consentement et la sécurité physique.
 
 ## Directory / Annuaire
 
@@ -82,7 +82,7 @@ Phase initiale de conception. Les dépôts publics présentent des intentions, e
 | [icik-robot-security-standard](https://github.com/Icikonshop/icik-robot-security-standard) | Security specifications | Spécifications de sécurité |
 | [icik-robot-security-tests](https://github.com/Icikonshop/icik-robot-security-tests) | Simulated security tests | Tests de sécurité simulés |
 
-All 25 public repositories are listed. At the time of this inventory, they contain planning and presentation documents; no released implementation is asserted here. / Les 25 dépôts publics sont listés. À la date de cet inventaire, ils contiennent des documents de présentation et de planification ; aucune implémentation publiée n’est affirmée ici.
+All 25 public repositories are listed. See the [review matrix](RELEASE_READINESS.md) for links to draft PRs and observed local test evidence. No draft is a release. / Les 25 dépôts publics sont listés. Voir la [matrice de revue](RELEASE_READINESS.md) pour les PR en brouillon et les preuves de tests locaux. Aucun brouillon ne constitue une release.
 
 ## Community documents / Documents communautaires
 
@@ -92,6 +92,8 @@ All 25 public repositories are listed. At the time of this inventory, they conta
 - [Governance / Gouvernance](GOVERNANCE.md)
 - [Licensing / Licences](LICENSING.md)
 - [Roadmap / Feuille de route](ROADMAP.md)
+- [Release readiness / Matrice de revue](RELEASE_READINESS.md)
+- [Dependency inventory / Dépendances](DEPENDENCIES.md)
 - [Robotics safety / Sécurité robotique](SAFETY.md)
 - [Partnerships / Partenariats](PARTNERSHIPS.md)
 
