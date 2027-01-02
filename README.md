@@ -1,5 +1,9 @@
 # ICIK Robotics Community
 
+![Illustration conceptuelle d'un robot de recherche fictif / Concept artwork of a fictional research robot](assets/robotics-community-hero.png)
+
+*Concept illustration only; not a manufactured ICIK robot. / Illustration conceptuelle, ne représentant pas un robot ICIK fabriqué.*
+
 **Intelligence. Technology. Solidarity. / Intelligence. Technologie. Solidarité.**
 
 [English](#english) · [Français](#français) · [Directory / Annuaire](#directory--annuaire)
