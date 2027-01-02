@@ -25,3 +25,14 @@ Feuille de route indicative, sans engagement de calendrier ni de financement.
 6. Applications : recherche Health et Health Innovators, Solidarity, Pro et Home ; étude des collaborations fabricants, Robot Store et Robot Future sous réserve d'examens juridiques et financiers.
 
 Chaque phase nécessite les validations appropriées avant essais physiques, lancement commercial ou déploiement. Aucune capacité opérationnelle, certification, collaboration ni date de livraison n'est promise.
+
+## Open collaboration sequence / Séquence de collaboration ouverte
+
+1. Community directory, governance and contribution workflow / Annuaire, gouvernance et contributions.
+2. Generic component schema, synthetic examples, validator and tests / Schéma générique, exemples fictifs, validation et tests.
+3. Specifications, simulator, SDK/API/package and adapters / Spécifications, simulateur, SDK/API/package et adaptateurs.
+4. Connectors, registry, skills, ROS 2 and URDF / Connecteurs, registre, compétences, ROS 2 et URDF.
+5. Safety, security and reproducible benchmarks / Sûreté, sécurité et benchmarks reproductibles.
+6. Academy, Health, Bionics and Solidarity: approved non-confidential resources only / Ressources non confidentielles approuvées uniquement.
+
+Versions require functional evidence, explicit licensing and review, not just repository creation. / Les versions nécessitent des preuves fonctionnelles, des licences explicites et une revue, pas seulement la création de dépôts.

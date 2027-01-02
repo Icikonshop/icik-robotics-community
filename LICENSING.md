@@ -1,29 +1,15 @@
 # Licensing / Politique de licences
 
-## English
+Approved policy / Politique validée — 2027-01-02. A policy alone does not grant a license to other repositories. / Une politique ne vaut pas octroi de licence aux autres dépôts.
 
-Current status: public presentations only. No open-source license is granted by this document. Copyright notices and applicable GitHub terms remain in effect.
+| Resource / Ressource | Policy / Politique |
+|---|---|
+| Approved public software, SDK, API, connectors / Logiciels publics approuvés, SDK, API, connecteurs | Apache-2.0 |
+| Software examples / Exemples logiciels | MIT |
+| Community and educational documentation / Documentation communautaire et pédagogique | CC BY 4.0 |
+| Data, standards and 3D assets / Données, standards et ressources 3D | Specific license after rights review / Licence spécifique après examen des droits |
+| Proprietary technology, trademarks and confidential inventions / Technologies propriétaires, marques et inventions confidentielles | Reserved / Droits réservés |
 
-Proposals under review, not approved:
-- SDKs, connectors and adapters: Apache-2.0 or MIT.
-- Interoperability specifications: an appropriate open specification license.
-- Educational documentation: CC BY 4.0.
-- Proprietary Brain, AI orchestration, internal models and trademarks: reserved rights.
-- Third-party software, models, datasets and assets: their respective licenses.
+Before publication or acceptance of contributions, check authorship, third-party rights, confidential inventions, dependencies and applicable licenses. Record the decision per repository or asset. No transfer from private repositories without authorization and IP review. / Avant toute publication ou acceptation de contribution, vérifier la paternité, les droits tiers, les inventions confidentielles, les dépendances et les licences applicables. Consigner la décision par dépôt ou ressource. Aucun transfert depuis les dépôts privés sans autorisation et revue PI.
 
-Before releasing code or accepting executable contributions, review intellectual property, patent implications, dependencies and contributor terms. Publish an explicit license for each approved release.
-
-## Français
-
-Statut actuel : présentations publiques uniquement. Ce document n'accorde aucune licence open source. Les mentions de droits d'auteur et les conditions GitHub applicables restent en vigueur.
-
-Propositions à étudier, non validées :
-- SDK, connecteurs et adaptateurs : Apache-2.0 ou MIT.
-- Spécifications d'interopérabilité : licence ouverte adaptée.
-- Documentation pédagogique : CC BY 4.0.
-- Cerveau numérique propriétaire, orchestration IA, modèles internes et marques : droits réservés.
-- Logiciels, modèles, données et ressources tiers : leurs licences respectives.
-
-Avant toute publication de code ou acceptation de contributions exécutables, examiner la propriété intellectuelle, les brevets, les dépendances et les conditions de contribution. Publier une licence explicite pour chaque diffusion approuvée.
-
-© 2026 Icikonshop SASU. All rights reserved.
+This portal documentation is covered by [LICENSE.md](LICENSE.md), with the exclusions stated there. / La documentation de ce portail est couverte par [LICENSE.md](LICENSE.md), sous réserve de ses exclusions.
